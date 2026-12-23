@@ -42,13 +42,6 @@ qu'ils apparaissent à l'écran.
     Faites défiler la page qui s'ouvre : sous la liste des dossiers, un texte
     présente le contenu et explique comment s'en servir.</td>
   </tr>
-  <tr>
-    <td align="center"><h3>4</h3></td>
-    <td><b>Télécharger une copie</b> (facultatif)<br>
-    Sur cette même page, cliquez sur le bouton vert <b>Code</b>, puis sur
-    <b>Download ZIP</b>. Tout le code est alors enregistré sur votre ordinateur,
-    dans un seul fichier compressé.</td>
-  </tr>
 </table>
 
 > [!NOTE]
